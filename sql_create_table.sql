@@ -1,0 +1,13 @@
+-- Create database and table for SIM Rumah Sakit
+CREATE DATABASE IF NOT EXISTS simrs CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
+USE simrs;
+
+CREATE TABLE IF NOT EXISTS pasien (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nama VARCHAR(150) NOT NULL,
+    usia INT NOT NULL,
+    alamat VARCHAR(255) NOT NULL,
+    penyakit VARCHAR(150) NOT NULL,
+    foto VARCHAR(255) DEFAULT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB;
